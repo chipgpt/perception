@@ -1244,6 +1244,84 @@
       "trivia": {
         "timeline": "timeline-nasa-begins-operations"
       }
+    },
+    "2027-01-22": {
+      "types": [
+        "perspective",
+        "timeline",
+        "angle",
+        "motion",
+        "balance"
+      ],
+      "trivia": {
+        "timeline": "timeline-pluto-becomes-a-dwarf-planet"
+      }
+    },
+    "2027-01-23": {
+      "types": [
+        "timeline",
+        "balance",
+        "view3d",
+        "proportion",
+        "motion"
+      ],
+      "trivia": {
+        "timeline": "timeline-harry-potter-first-book-uk"
+      }
+    },
+    "2027-01-24": {
+      "types": [
+        "view3d",
+        "time",
+        "perspective",
+        "angle",
+        "motion"
+      ],
+      "trivia": {}
+    },
+    "2027-01-25": {
+      "types": [
+        "perspective",
+        "angle",
+        "balance",
+        "memory",
+        "timeline"
+      ],
+      "trivia": {
+        "timeline": "timeline-titanic-sinks"
+      }
+    },
+    "2027-01-26": {
+      "types": [
+        "balance",
+        "view3d",
+        "rhythm",
+        "memory",
+        "angle"
+      ],
+      "trivia": {}
+    },
+    "2027-01-27": {
+      "types": [
+        "memory",
+        "balance",
+        "timeline",
+        "motion",
+        "proportion"
+      ],
+      "trivia": {
+        "timeline": "timeline-jaws-released"
+      }
+    },
+    "2027-01-28": {
+      "types": [
+        "motion",
+        "angle",
+        "rhythm",
+        "view3d",
+        "time"
+      ],
+      "trivia": {}
     }
   },
   "used": {
@@ -1630,6 +1708,22 @@
     "timeline-nasa-begins-operations": {
       "day": "2027-01-21",
       "fingerprint": "3074bd646fe759364d40a8fae8bbe1bb067394e9a8a6a1677887297fe81ddf03"
+    },
+    "timeline-pluto-becomes-a-dwarf-planet": {
+      "day": "2027-01-22",
+      "fingerprint": "a6c92ed290715508db53aa52fb7626bd9f5a2dee5b530b6c7cf51c997ce02cb3"
+    },
+    "timeline-harry-potter-first-book-uk": {
+      "day": "2027-01-23",
+      "fingerprint": "9983a37e20c65e7b0a38b8ebfe6cea0a1458da3f0e43cf92b7286160a0a05240"
+    },
+    "timeline-titanic-sinks": {
+      "day": "2027-01-25",
+      "fingerprint": "b3da94e8190eed49695c08ea89a944aaf7c3683c6b28b6080f34f2fdc021647b"
+    },
+    "timeline-jaws-released": {
+      "day": "2027-01-27",
+      "fingerprint": "9e93ce1711f41fd19f401bcf2038a0a83fdd8bf1aaf7a9ea424c324b74174f30"
     }
   }
 }
