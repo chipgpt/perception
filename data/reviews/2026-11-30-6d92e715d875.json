@@ -1,0 +1,61 @@
+{
+  "generatedOn": "2026-11-30",
+  "model": "gpt-5.5",
+  "reviewRequired": true,
+  "candidates": [
+    {
+      "id": "timeline-the-legend-of-zelda-japan",
+      "evidence": "Nintendo’s official Zelda history lists the first game’s Family Computer Disk System release date as February 21, 1986.",
+      "familiarity": "A globally famous Nintendo franchise commonly known from games, schoolyard talk, and pop culture.",
+      "source": {
+        "name": "Nintendo Japan",
+        "url": "https://www.nintendo.com/jp/character/zelda/history/index.html"
+      }
+    },
+    {
+      "id": "timeline-first-modern-olympics",
+      "evidence": "The IOC charter says the first modern Games were celebrated in Athens, Greece, in 1896.",
+      "familiarity": "The Olympics are globally familiar, and Athens 1896 is a common historical anchor for the modern Games.",
+      "source": {
+        "name": "International Olympic Committee",
+        "url": "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Olympic-Studies-Centre/List-of-Resources/Official-Publications/Olympic-Charters/EN-2010-Olympic-Charter.pdf#page=11"
+      }
+    },
+    {
+      "id": "timeline-mickey-mouse-debut",
+      "evidence": "Disney’s official page says Mickey Mouse made his debut in Steamboat Willie in 1928.",
+      "familiarity": "Mickey Mouse is a household Disney character, and Steamboat Willie is often cited as his classic debut.",
+      "source": {
+        "name": "Disney News",
+        "url": "https://news.disney.com/facts-mickey-mouse-decades"
+      }
+    },
+    {
+      "id": "timeline-lincoln-cent-issued",
+      "evidence": "The U.S. Mint timeline records the Lincoln cent as issued on August 2, 1909.",
+      "familiarity": "U.S. pennies are common everyday objects, and Lincoln’s portrait is one of the best-known coin designs.",
+      "source": {
+        "name": "U.S. Mint",
+        "url": "https://www.usmint.gov/content/usmint/us/en/learn/history/timeline.html"
+      }
+    },
+    {
+      "id": "duration-longest-total-solar-eclipse",
+      "evidence": "NASA says the July 16, 2186 eclipse will have the longest totality in its long-span catalog, lasting 7 minutes 29 seconds.",
+      "familiarity": "Eclipses are widely covered in school science and news, so players can estimate totality as minutes, not hours.",
+      "source": {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/eclipses/faq/"
+      }
+    },
+    {
+      "id": "duration-nhl-intermission-2025-26",
+      "evidence": "The NHL 2025–2026 rulebook states that intermissions expire after 18 minutes unless the League designates a different length.",
+      "familiarity": "Hockey is a common spectator sport, and fans often experience intermissions during broadcasts or live games.",
+      "source": {
+        "name": "National Hockey League",
+        "url": "https://media.nhl.com/site/asset/public/ext/2025-26/2025-26Rules.pdf#page=129"
+      }
+    }
+  ]
+}

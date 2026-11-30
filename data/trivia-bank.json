@@ -1430,6 +1430,45 @@
         "name": "Bloomsbury Publishing",
         "url": "https://media.bloomsbury.com/rep/files/harry-potter-activity-pack.pdf"
       }
+    },
+    {
+      "id": "timeline-the-legend-of-zelda-japan",
+      "factKey": "timeline-the-legend-of-zelda-japan",
+      "title": "The Legend of Zelda",
+      "caption": "Original Japanese release year for the first Legend of Zelda game.",
+      "explain": "Nintendo’s Japanese series history says The Legend of Zelda began with the Family Computer Disk System release on February 21, 1986. Original territory is Japan. It is familiar because Zelda is one of Nintendo’s best-known game series, so players may roughly place it in the NES-era 1980s.",
+      "type": "timeline",
+      "answer": 1986,
+      "source": {
+        "name": "Nintendo Japan",
+        "url": "https://www.nintendo.com/jp/character/zelda/history/index.html"
+      }
+    },
+    {
+      "id": "timeline-first-modern-olympics",
+      "factKey": "timeline-first-modern-olympics",
+      "title": "First modern Olympics",
+      "caption": "Year the first modern Olympic Games were held in Athens.",
+      "explain": "The IOC’s Olympic Charter preamble states that the first Olympic Games of modern times were celebrated in Athens, Greece, in 1896. It is familiar because the Olympics are a recurring global sports event and their modern revival is often taught in school or mentioned during broadcasts.",
+      "type": "timeline",
+      "answer": 1896,
+      "source": {
+        "name": "International Olympic Committee",
+        "url": "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Olympic-Studies-Centre/List-of-Resources/Official-Publications/Olympic-Charters/EN-2010-Olympic-Charter.pdf#page=11"
+      }
+    },
+    {
+      "id": "duration-nhl-intermission-2025-26",
+      "factKey": "duration-nhl-intermission-2025-26",
+      "title": "NHL intermission",
+      "caption": "2025–2026 NHL rulebook intermission length between regulation periods.",
+      "explain": "The 2025–2026 NHL Official Rules, Rule 77.2, says play resumes after each intermission upon expiration of 18 minutes, unless the League designates another length. The answer is 18 minutes, or 1,080 seconds. It is familiar because NHL games are common televised sports and intermission length is noticeable to fans.",
+      "type": "duration",
+      "answer": 1080,
+      "source": {
+        "name": "National Hockey League",
+        "url": "https://media.nhl.com/site/asset/public/ext/2025-26/2025-26Rules.pdf#page=129"
+      }
     }
   ]
 }
