@@ -1458,45 +1458,6 @@
       }
     },
     {
-      "id": "timeline-mickey-mouse-debut",
-      "factKey": "timeline-mickey-mouse-debut",
-      "title": "Mickey Mouse debuts",
-      "caption": "Year Mickey Mouse debuted in Steamboat Willie.",
-      "explain": "Disney’s official Mickey Mouse facts page says Mickey Mouse made his debut in Steamboat Willie in 1928. The question is scoped to the public debut year. It is familiar because Mickey is one of the most recognizable cartoon characters in the world.",
-      "type": "timeline",
-      "answer": 1928,
-      "source": {
-        "name": "Disney News",
-        "url": "https://news.disney.com/facts-mickey-mouse-decades"
-      }
-    },
-    {
-      "id": "timeline-lincoln-cent-issued",
-      "factKey": "timeline-lincoln-cent-issued",
-      "title": "Lincoln cent issued",
-      "caption": "Year the U.S. Mint first issued the Lincoln cent.",
-      "explain": "The U.S. Mint timeline lists August 2, 1909 as the date the Lincoln cent was issued, honoring the 100th anniversary of Abraham Lincoln’s birth. It is familiar because pennies are everyday objects in the United States and Lincoln’s portrait on the cent is widely recognized.",
-      "type": "timeline",
-      "answer": 1909,
-      "source": {
-        "name": "U.S. Mint",
-        "url": "https://www.usmint.gov/content/usmint/us/en/learn/history/timeline.html"
-      }
-    },
-    {
-      "id": "duration-longest-total-solar-eclipse",
-      "factKey": "duration-longest-total-solar-eclipse",
-      "title": "Longest total solar eclipse",
-      "caption": "Central totality duration for the longest total solar eclipse in NASA’s catalog.",
-      "explain": "NASA’s eclipse FAQ and catalog identify the July 16, 2186 total solar eclipse as the longest in the 4000 BCE–8000 CE span, lasting 7 minutes 29 seconds. The answer is 449 seconds. It is familiar because solar eclipses are common public science events, and many people know totality lasts only minutes.",
-      "type": "duration",
-      "answer": 449,
-      "source": {
-        "name": "NASA Science",
-        "url": "https://science.nasa.gov/eclipses/faq/"
-      }
-    },
-    {
       "id": "duration-nhl-intermission-2025-26",
       "factKey": "duration-nhl-intermission-2025-26",
       "title": "NHL intermission",
