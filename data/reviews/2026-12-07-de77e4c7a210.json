@@ -1,0 +1,70 @@
+{
+  "generatedOn": "2026-12-07",
+  "model": "gpt-5.5",
+  "reviewRequired": true,
+  "candidates": [
+    {
+      "id": "timeline-nes-north-america",
+      "evidence": "Nintendo’s company history says the NES launched in North America in 1985, while the Family Computer had launched in Japan in 1983.",
+      "familiarity": "Many casual players know the NES as the console that brought Mario, Duck Hunt, and 1980s home gaming into everyday pop culture.",
+      "source": {
+        "name": "Nintendo of America Press Center",
+        "url": "https://press.nintendo.com/en-CA/CompanyHistory"
+      }
+    },
+    {
+      "id": "timeline-ipad-introduced",
+      "evidence": "Apple’s own January 27, 2010 press release states that Apple introduced iPad in San Francisco on that date.",
+      "familiarity": "Tablets and iPads are common everyday technology, and many people remember Steve Jobs–era Apple product launches.",
+      "source": {
+        "name": "Apple Newsroom",
+        "url": "https://www.apple.com/newsroom/2010/01/27Apple-Launches-iPad/"
+      }
+    },
+    {
+      "id": "timeline-playstation-2-japan",
+      "evidence": "PlayStation’s history page lists the PS2 Japanese release as March 4, 2000, followed by North America and Europe later in 2000.",
+      "familiarity": "The PS2 is one of the best-known video game consoles, remembered for DVD playback and major game franchises.",
+      "source": {
+        "name": "PlayStation official history",
+        "url": "https://www.playstation.com/en-us/playstation-history/2000-ps2-psp/"
+      }
+    },
+    {
+      "id": "timeline-50-state-quarters-begin",
+      "evidence": "The U.S. Mint states the 50 State Quarters Program launched in 1999 and issued five state designs per year.",
+      "familiarity": "State quarters were widely collected from pocket change and used in classrooms, so many U.S. players have a rough memory of the era.",
+      "source": {
+        "name": "United States Mint",
+        "url": "https://www.usmint.gov/content/usmint/us/en/learn/coins-and-medals/circulating-coins/quarter/50-state-quarters.html"
+      }
+    },
+    {
+      "id": "timeline-brown-v-board-decision",
+      "evidence": "The Library of Congress exhibition says the Supreme Court announced the unanimous Brown decision on May 17, 1954.",
+      "familiarity": "Brown v. Board is a standard school-history topic and a landmark civil-rights case.",
+      "source": {
+        "name": "Library of Congress",
+        "url": "https://www.loc.gov/exhibits/brown/brown-brown.html"
+      }
+    },
+    {
+      "id": "duration-golf-ball-search-2023",
+      "evidence": "The USGA 2023 Rules material states that a player has three minutes to find a ball after starting the search.",
+      "familiarity": "Golf is a common recreational sport, and even casual viewers recognize players searching for balls in rough or trees.",
+      "source": {
+        "name": "USGA",
+        "url": "https://rulesworkshops.usga.org/content/dam/usga/pdf/2023/rules/2023RulesPoster.pdf"
+      }
+    },
+    {
+      "id": "duration-mlb-between-batters-2023",
+      "evidence": "MLB’s pitch-timer glossary says the 2023 rule implemented a 30-second timer between batters.",
+      "familiarity": "Baseball’s pitch clock has been a highly visible recent MLB rule change, familiar to fans and casual sports-news followers.",
+      "source": {
+        "name": "MLB.com",
+        "url": "https://www.mlb.com/glossary/rules/pitch-timer"
+      }
+    }
+  ]
+}

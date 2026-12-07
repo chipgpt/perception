@@ -1469,6 +1469,45 @@
         "name": "National Hockey League",
         "url": "https://media.nhl.com/site/asset/public/ext/2025-26/2025-26Rules.pdf#page=129"
       }
+    },
+    {
+      "id": "timeline-nes-north-america",
+      "factKey": "timeline-nes-north-america",
+      "title": "NES in North America",
+      "caption": "Nintendo’s 8-bit home console launch in North America.",
+      "explain": "Nintendo lists 1985 as the year the Nintendo Entertainment System launched in North America, noting the earlier Japanese Family Computer launch was in 1983. Original release territory is North America.",
+      "type": "timeline",
+      "answer": 1985,
+      "source": {
+        "name": "Nintendo of America Press Center",
+        "url": "https://press.nintendo.com/en-CA/CompanyHistory"
+      }
+    },
+    {
+      "id": "timeline-50-state-quarters-begin",
+      "factKey": "timeline-50-state-quarters-begin",
+      "title": "50 State Quarters begin",
+      "caption": "The U.S. Mint starts the circulating state-quarter program.",
+      "explain": "The U.S. Mint says the 50 State Quarters Program launched in 1999 and ran for 10 years, beginning with Delaware and ending with Hawaii in 2008.",
+      "type": "timeline",
+      "answer": 1999,
+      "source": {
+        "name": "United States Mint",
+        "url": "https://www.usmint.gov/content/usmint/us/en/learn/coins-and-medals/circulating-coins/quarter/50-state-quarters.html"
+      }
+    },
+    {
+      "id": "duration-golf-ball-search-2023",
+      "factKey": "duration-golf-ball-search-2023",
+      "title": "Golf ball search",
+      "caption": "2023 Rules of Golf: time allowed to find a ball.",
+      "explain": "The USGA’s 2023 Rules poster says that once a player starts searching for a ball, they have three minutes to find it before it is lost. Three minutes equals 180 seconds.",
+      "type": "duration",
+      "answer": 180,
+      "source": {
+        "name": "USGA",
+        "url": "https://rulesworkshops.usga.org/content/dam/usga/pdf/2023/rules/2023RulesPoster.pdf"
+      }
     }
   ]
 }
