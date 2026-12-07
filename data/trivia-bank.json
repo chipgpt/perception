@@ -1469,6 +1469,97 @@
         "name": "National Hockey League",
         "url": "https://media.nhl.com/site/asset/public/ext/2025-26/2025-26Rules.pdf#page=129"
       }
+    },
+    {
+      "id": "timeline-nes-north-america",
+      "factKey": "timeline-nes-north-america",
+      "title": "NES in North America",
+      "caption": "Nintendo’s 8-bit home console launch in North America.",
+      "explain": "Nintendo lists 1985 as the year the Nintendo Entertainment System launched in North America, noting the earlier Japanese Family Computer launch was in 1983. Original release territory is North America.",
+      "type": "timeline",
+      "answer": 1985,
+      "source": {
+        "name": "Nintendo of America Press Center",
+        "url": "https://press.nintendo.com/en-CA/CompanyHistory"
+      }
+    },
+    {
+      "id": "timeline-ipad-introduced",
+      "factKey": "timeline-ipad-introduced",
+      "title": "iPad introduced",
+      "caption": "Apple introduces its tablet computer to the public.",
+      "explain": "Apple’s newsroom press release dated January 27, 2010 says Apple introduced iPad that day in San Francisco. The answer is the year of that public introduction, not the later retail availability.",
+      "type": "timeline",
+      "answer": 2010,
+      "source": {
+        "name": "Apple Newsroom",
+        "url": "https://www.apple.com/newsroom/2010/01/27Apple-Launches-iPad/"
+      }
+    },
+    {
+      "id": "timeline-playstation-2-japan",
+      "factKey": "timeline-playstation-2-japan",
+      "title": "PlayStation 2 launched",
+      "caption": "Sony’s PS2 first reaches stores in Japan.",
+      "explain": "PlayStation’s official history gives the PlayStation 2 Japanese release date as March 4, 2000, with North American and European releases later the same year. Original release territory is Japan.",
+      "type": "timeline",
+      "answer": 2000,
+      "source": {
+        "name": "PlayStation official history",
+        "url": "https://www.playstation.com/en-us/playstation-history/2000-ps2-psp/"
+      }
+    },
+    {
+      "id": "timeline-50-state-quarters-begin",
+      "factKey": "timeline-50-state-quarters-begin",
+      "title": "50 State Quarters begin",
+      "caption": "The U.S. Mint starts the circulating state-quarter program.",
+      "explain": "The U.S. Mint says the 50 State Quarters Program launched in 1999 and ran for 10 years, beginning with Delaware and ending with Hawaii in 2008.",
+      "type": "timeline",
+      "answer": 1999,
+      "source": {
+        "name": "United States Mint",
+        "url": "https://www.usmint.gov/content/usmint/us/en/learn/coins-and-medals/circulating-coins/quarter/50-state-quarters.html"
+      }
+    },
+    {
+      "id": "timeline-brown-v-board-decision",
+      "factKey": "timeline-brown-v-board-decision",
+      "title": "Brown v. Board decision",
+      "caption": "The U.S. Supreme Court rules on school segregation.",
+      "explain": "The Library of Congress states that the Supreme Court announced its unanimous Brown v. Board of Education decision on May 17, 1954. The answer is the decision year.",
+      "type": "timeline",
+      "answer": 1954,
+      "source": {
+        "name": "Library of Congress",
+        "url": "https://www.loc.gov/exhibits/brown/brown-brown.html"
+      }
+    },
+    {
+      "id": "duration-golf-ball-search-2023",
+      "factKey": "duration-golf-ball-search-2023",
+      "title": "Golf ball search",
+      "caption": "2023 Rules of Golf: time allowed to find a ball.",
+      "explain": "The USGA’s 2023 Rules poster says that once a player starts searching for a ball, they have three minutes to find it before it is lost. Three minutes equals 180 seconds.",
+      "type": "duration",
+      "answer": 180,
+      "source": {
+        "name": "USGA",
+        "url": "https://rulesworkshops.usga.org/content/dam/usga/pdf/2023/rules/2023RulesPoster.pdf"
+      }
+    },
+    {
+      "id": "duration-mlb-between-batters-2023",
+      "factKey": "duration-mlb-between-batters-2023",
+      "title": "MLB between-batters timer",
+      "caption": "2023 MLB pitch-timer rule: time between batters.",
+      "explain": "MLB’s official glossary for the 2023 pitch-timer rule says a 30-second timer was implemented between batters. The answer is the regulation timer length in seconds.",
+      "type": "duration",
+      "answer": 30,
+      "source": {
+        "name": "MLB.com",
+        "url": "https://www.mlb.com/glossary/rules/pitch-timer"
+      }
     }
   ]
 }
