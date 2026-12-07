@@ -1322,6 +1322,84 @@
         "time"
       ],
       "trivia": {}
+    },
+    "2027-01-29": {
+      "types": [
+        "proportion",
+        "perspective",
+        "rhythm",
+        "duration",
+        "view3d"
+      ],
+      "trivia": {
+        "duration": "duration-nhl-intermission-2025-26"
+      }
+    },
+    "2027-01-30": {
+      "types": [
+        "motion",
+        "memory",
+        "view3d",
+        "balance",
+        "angle"
+      ],
+      "trivia": {}
+    },
+    "2027-01-31": {
+      "types": [
+        "angle",
+        "timeline",
+        "proportion",
+        "time",
+        "rhythm"
+      ],
+      "trivia": {
+        "timeline": "timeline-first-macintosh-introduced"
+      }
+    },
+    "2027-02-01": {
+      "types": [
+        "angle",
+        "rhythm",
+        "memory",
+        "balance",
+        "motion"
+      ],
+      "trivia": {}
+    },
+    "2027-02-02": {
+      "types": [
+        "perspective",
+        "rhythm",
+        "time",
+        "timeline",
+        "proportion"
+      ],
+      "trivia": {
+        "timeline": "timeline-the-legend-of-zelda-japan"
+      }
+    },
+    "2027-02-03": {
+      "types": [
+        "angle",
+        "memory",
+        "proportion",
+        "motion",
+        "balance"
+      ],
+      "trivia": {}
+    },
+    "2027-02-04": {
+      "types": [
+        "proportion",
+        "view3d",
+        "timeline",
+        "memory",
+        "balance"
+      ],
+      "trivia": {
+        "timeline": "timeline-barbie-debuts"
+      }
     }
   },
   "used": {
@@ -1724,6 +1802,22 @@
     "timeline-jaws-released": {
       "day": "2027-01-27",
       "fingerprint": "9e93ce1711f41fd19f401bcf2038a0a83fdd8bf1aaf7a9ea424c324b74174f30"
+    },
+    "duration-nhl-intermission-2025-26": {
+      "day": "2027-01-29",
+      "fingerprint": "60c367d14543a98d17cc82a9f07e6da3e0dc7a81f745c0b334ea6a350e531490"
+    },
+    "timeline-first-macintosh-introduced": {
+      "day": "2027-01-31",
+      "fingerprint": "dc237cefb78aad1384341ba2179d2a7552b6831cc5951600a09a2f49a2ceb140"
+    },
+    "timeline-the-legend-of-zelda-japan": {
+      "day": "2027-02-02",
+      "fingerprint": "e9b45a914dc9cab6cd951cec087cf8ed9774155f72ef1a1e5300826a7d11e0a0"
+    },
+    "timeline-barbie-debuts": {
+      "day": "2027-02-04",
+      "fingerprint": "8caf56db0a31a8283c3b8821c4c86d3c170919a4a7887c46b6cd2176cab5d1b3"
     }
   }
 }
