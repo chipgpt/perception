@@ -1508,6 +1508,32 @@
         "name": "USGA",
         "url": "https://rulesworkshops.usga.org/content/dam/usga/pdf/2023/rules/2023RulesPoster.pdf"
       }
+    },
+    {
+      "id": "timeline-playstation-2-japan",
+      "factKey": "timeline-playstation-2-japan",
+      "title": "PlayStation 2 in Japan",
+      "caption": "Year Sony released the PlayStation 2 in Japan, before later North American and European launches.",
+      "explain": "The answer uses the original Japanese release because PlayStation’s own history lists different regional dates. The PS2 is one of the most recognizable home game consoles, so many players can place it around the turn of the millennium.",
+      "type": "timeline",
+      "answer": 2000,
+      "source": {
+        "name": "PlayStation",
+        "url": "https://www.playstation.com/en-us/playstation-history/2000-ps2-psp/"
+      }
+    },
+    {
+      "id": "timeline-minecraft-full-release",
+      "factKey": "timeline-minecraft-full-release",
+      "title": "Minecraft full release",
+      "caption": "Year Minecraft’s full version was released after earlier PC versions.",
+      "explain": "The answer is the full-version release year, not the earlier first PC version. Minecraft is one of the world’s most recognizable games, especially among students, parents, and casual gamers.",
+      "type": "timeline",
+      "answer": 2011,
+      "source": {
+        "name": "Minecraft",
+        "url": "https://www.minecraft.net/en-us/about-minecraft"
+      }
     }
   ]
 }

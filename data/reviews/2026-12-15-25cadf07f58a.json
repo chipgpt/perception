@@ -1,0 +1,70 @@
+{
+  "generatedOn": "2026-12-15",
+  "model": "gpt-5.5",
+  "reviewRequired": true,
+  "candidates": [
+    {
+      "id": "timeline-rosa-parks-bus-arrest",
+      "evidence": "The Library of Congress exhibition page says Parks was arrested on December 1, 1955, and the bus boycott began around her trial days later.",
+      "familiarity": "Rosa Parks and the Montgomery Bus Boycott are widely taught in U.S. history and civil-rights lessons.",
+      "source": {
+        "name": "Library of Congress",
+        "url": "https://www.loc.gov/exhibitions/rosa-parks-in-her-own-words/the-bus-boycott/all-objects"
+      }
+    },
+    {
+      "id": "timeline-casablanca-opens-new-york",
+      "evidence": "The Library of Congress notes that Casablanca opened in New York City on November 26, 1942.",
+      "familiarity": "Casablanca is one of the best-known classic films, often referenced for its quotes and World War II setting.",
+      "source": {
+        "name": "Library of Congress",
+        "url": "https://www.loc.gov/item/today-in-history/november-26?loclr=eatod"
+      }
+    },
+    {
+      "id": "timeline-playstation-2-japan",
+      "evidence": "PlayStation’s history page gives the Japanese PS2 release as March 4, 2000, with North America and Europe following later in 2000.",
+      "familiarity": "The PlayStation 2 is a major gaming-console milestone and a common reference point for early-2000s gaming.",
+      "source": {
+        "name": "PlayStation",
+        "url": "https://www.playstation.com/en-us/playstation-history/2000-ps2-psp/"
+      }
+    },
+    {
+      "id": "timeline-minecraft-full-release",
+      "evidence": "Minecraft’s official about page says the first PC version was released in 2009 and the full version in 2011.",
+      "familiarity": "Minecraft is a mainstream game known through schools, YouTube, kids’ culture, and casual gaming.",
+      "source": {
+        "name": "Minecraft",
+        "url": "https://www.minecraft.net/en-us/about-minecraft"
+      }
+    },
+    {
+      "id": "duration-hey-jude-single",
+      "evidence": "The Beatles’ official song page lists Hey Jude with a length of 7:11.",
+      "familiarity": "Hey Jude is a famous Beatles song, and many listeners know it as a long pop single with an extended chorus.",
+      "source": {
+        "name": "The Beatles",
+        "url": "https://www.thebeatles.com/hey-jude"
+      }
+    },
+    {
+      "id": "duration-aladdin-1992",
+      "evidence": "Disney’s Aladdin page lists the animated film’s runtime as 1h 30min and its release date as November 25, 1992.",
+      "familiarity": "Aladdin is a popular Disney film with well-known songs and characters, familiar across generations.",
+      "source": {
+        "name": "Disney Movies",
+        "url": "https://movies.disney.com/aladdin"
+      }
+    },
+    {
+      "id": "duration-mlb-pitch-timer-runners-2024",
+      "evidence": "MLB’s pitch timer glossary says the timer with runners on base was reduced to 18 seconds starting in 2024.",
+      "familiarity": "The pitch clock has been a visible recent MLB rule change, often discussed by fans and broadcasters.",
+      "source": {
+        "name": "MLB.com",
+        "url": "https://www.mlb.com/glossary/rules/pitch-timer"
+      }
+    }
+  ]
+}
