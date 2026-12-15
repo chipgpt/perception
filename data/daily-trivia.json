@@ -1400,6 +1400,94 @@
       "trivia": {
         "timeline": "timeline-barbie-debuts"
       }
+    },
+    "2027-02-05": {
+      "types": [
+        "memory",
+        "balance",
+        "duration",
+        "proportion",
+        "rhythm"
+      ],
+      "trivia": {
+        "duration": "duration-golf-ball-search-2023"
+      }
+    },
+    "2027-02-06": {
+      "types": [
+        "proportion",
+        "view3d",
+        "balance",
+        "memory",
+        "time"
+      ],
+      "trivia": {}
+    },
+    "2027-02-07": {
+      "types": [
+        "memory",
+        "perspective",
+        "time",
+        "motion",
+        "balance"
+      ],
+      "trivia": {}
+    },
+    "2027-02-08": {
+      "types": [
+        "view3d",
+        "balance",
+        "memory",
+        "angle",
+        "perspective"
+      ],
+      "trivia": {}
+    },
+    "2027-02-09": {
+      "types": [
+        "memory",
+        "perspective",
+        "proportion",
+        "view3d",
+        "timeline"
+      ],
+      "trivia": {
+        "timeline": "timeline-50-state-quarters-begin"
+      }
+    },
+    "2027-02-10": {
+      "types": [
+        "time",
+        "memory",
+        "motion",
+        "timeline",
+        "view3d"
+      ],
+      "trivia": {
+        "timeline": "timeline-mount-rushmore-completed"
+      }
+    },
+    "2027-02-11": {
+      "types": [
+        "time",
+        "rhythm",
+        "motion",
+        "balance",
+        "memory"
+      ],
+      "trivia": {}
+    },
+    "2027-02-12": {
+      "types": [
+        "view3d",
+        "balance",
+        "timeline",
+        "angle",
+        "rhythm"
+      ],
+      "trivia": {
+        "timeline": "timeline-first-modern-olympics"
+      }
     }
   },
   "used": {
@@ -1818,6 +1906,22 @@
     "timeline-barbie-debuts": {
       "day": "2027-02-04",
       "fingerprint": "8caf56db0a31a8283c3b8821c4c86d3c170919a4a7887c46b6cd2176cab5d1b3"
+    },
+    "duration-golf-ball-search-2023": {
+      "day": "2027-02-05",
+      "fingerprint": "fabafe1b45f85fb6b8b38e535ba0637c3d577de60826248879706b4a24433ef7"
+    },
+    "timeline-50-state-quarters-begin": {
+      "day": "2027-02-09",
+      "fingerprint": "3a9bb79a98101b7746a09ce543e91b2a733bee81d0e6fd2e6ab6a8d9bb5946fa"
+    },
+    "timeline-mount-rushmore-completed": {
+      "day": "2027-02-10",
+      "fingerprint": "dc324f520c9f20cf654fbba71dd4c08cb22b84d4a53aaed716fb75c353e04c76"
+    },
+    "timeline-first-modern-olympics": {
+      "day": "2027-02-12",
+      "fingerprint": "554ac85e8a58d49ff940890826e8469b584ce1b6c242adb189a7908fcd6e8db0"
     }
   }
 }
