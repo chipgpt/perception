@@ -1508,6 +1508,97 @@
         "name": "USGA",
         "url": "https://rulesworkshops.usga.org/content/dam/usga/pdf/2023/rules/2023RulesPoster.pdf"
       }
+    },
+    {
+      "id": "timeline-rosa-parks-bus-arrest",
+      "factKey": "timeline-rosa-parks-bus-arrest",
+      "title": "Rosa Parks bus arrest",
+      "caption": "Year Rosa Parks was arrested after refusing to give up her bus seat in Montgomery.",
+      "explain": "The answer is the calendar year of Rosa Parks’s December 1 arrest. This is a familiar school-history and civil-rights landmark, so players can plausibly estimate it even if they do not know the exact date.",
+      "type": "timeline",
+      "answer": 1955,
+      "source": {
+        "name": "Library of Congress",
+        "url": "https://www.loc.gov/exhibitions/rosa-parks-in-her-own-words/the-bus-boycott/all-objects"
+      }
+    },
+    {
+      "id": "timeline-casablanca-opens-new-york",
+      "factKey": "timeline-casablanca-opens-new-york",
+      "title": "Casablanca opens in New York",
+      "caption": "Year the film Casablanca opened in New York City, its original U.S. opening.",
+      "explain": "The answer is the year of the New York City opening, since film rollout dates can differ by territory or city. Casablanca is a classic Hollywood title many people know from school, TV, or pop-culture references.",
+      "type": "timeline",
+      "answer": 1942,
+      "source": {
+        "name": "Library of Congress",
+        "url": "https://www.loc.gov/item/today-in-history/november-26?loclr=eatod"
+      }
+    },
+    {
+      "id": "timeline-playstation-2-japan",
+      "factKey": "timeline-playstation-2-japan",
+      "title": "PlayStation 2 in Japan",
+      "caption": "Year Sony released the PlayStation 2 in Japan, before later North American and European launches.",
+      "explain": "The answer uses the original Japanese release because PlayStation’s own history lists different regional dates. The PS2 is one of the most recognizable home game consoles, so many players can place it around the turn of the millennium.",
+      "type": "timeline",
+      "answer": 2000,
+      "source": {
+        "name": "PlayStation",
+        "url": "https://www.playstation.com/en-us/playstation-history/2000-ps2-psp/"
+      }
+    },
+    {
+      "id": "timeline-minecraft-full-release",
+      "factKey": "timeline-minecraft-full-release",
+      "title": "Minecraft full release",
+      "caption": "Year Minecraft’s full version was released after earlier PC versions.",
+      "explain": "The answer is the full-version release year, not the earlier first PC version. Minecraft is one of the world’s most recognizable games, especially among students, parents, and casual gamers.",
+      "type": "timeline",
+      "answer": 2011,
+      "source": {
+        "name": "Minecraft",
+        "url": "https://www.minecraft.net/en-us/about-minecraft"
+      }
+    },
+    {
+      "id": "duration-hey-jude-single",
+      "factKey": "duration-hey-jude-single",
+      "title": "Hey Jude",
+      "caption": "Length of the Beatles single, using the official song page time.",
+      "explain": "The answer is 7 minutes 11 seconds converted to seconds: 7×60 + 11 = 431. It is exact to the official listed track length. The song is a very familiar Beatles hit, and its unusually long sing-along ending makes the duration guessable.",
+      "type": "duration",
+      "answer": 431,
+      "source": {
+        "name": "The Beatles",
+        "url": "https://www.thebeatles.com/hey-jude"
+      }
+    },
+    {
+      "id": "duration-aladdin-1992",
+      "factKey": "duration-aladdin-1992",
+      "title": "Aladdin",
+      "caption": "Runtime of Disney’s 1992 animated Aladdin, as listed by Disney.",
+      "explain": "The answer is 1 hour 30 minutes converted to seconds: 90×60 = 5,400. This is an exact runtime as presented on Disney’s movie page. Aladdin is a widely recognized animated musical, so players can estimate a typical feature-length runtime.",
+      "type": "duration",
+      "answer": 5400,
+      "source": {
+        "name": "Disney Movies",
+        "url": "https://movies.disney.com/aladdin"
+      }
+    },
+    {
+      "id": "duration-mlb-pitch-timer-runners-2024",
+      "factKey": "duration-mlb-pitch-timer-runners-2024",
+      "title": "MLB pitch timer with runners",
+      "caption": "MLB pitch-timer limit with runners on base starting in the 2024 rule change.",
+      "explain": "The answer is the 2024 MLB pitch-timer value with runners on base. The caption scopes the season because this rule has changed over time. Baseball fans may know the pitch clock from recent MLB games even if they only remember the rough pace-of-play idea.",
+      "type": "duration",
+      "answer": 18,
+      "source": {
+        "name": "MLB.com",
+        "url": "https://www.mlb.com/glossary/rules/pitch-timer"
+      }
     }
   ]
 }
