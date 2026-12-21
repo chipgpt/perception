@@ -1488,6 +1488,72 @@
       "trivia": {
         "timeline": "timeline-first-modern-olympics"
       }
+    },
+    "2027-02-13": {
+      "types": [
+        "view3d",
+        "memory",
+        "balance",
+        "angle",
+        "proportion"
+      ],
+      "trivia": {}
+    },
+    "2027-02-14": {
+      "types": [
+        "time",
+        "angle",
+        "proportion",
+        "timeline",
+        "view3d"
+      ],
+      "trivia": {
+        "timeline": "timeline-minecraft-full-release"
+      }
+    },
+    "2027-02-15": {
+      "types": [
+        "motion",
+        "proportion",
+        "balance",
+        "time",
+        "timeline"
+      ],
+      "trivia": {
+        "timeline": "timeline-first-woman-in-space"
+      }
+    },
+    "2027-02-16": {
+      "types": [
+        "balance",
+        "proportion",
+        "angle",
+        "rhythm",
+        "motion"
+      ],
+      "trivia": {}
+    },
+    "2027-02-17": {
+      "types": [
+        "memory",
+        "perspective",
+        "angle",
+        "proportion",
+        "timeline"
+      ],
+      "trivia": {
+        "timeline": "timeline-world-war-ii-begins-in-europe"
+      }
+    },
+    "2027-02-18": {
+      "types": [
+        "perspective",
+        "view3d",
+        "proportion",
+        "rhythm",
+        "angle"
+      ],
+      "trivia": {}
     }
   },
   "used": {
@@ -1922,6 +1988,18 @@
     "timeline-first-modern-olympics": {
       "day": "2027-02-12",
       "fingerprint": "554ac85e8a58d49ff940890826e8469b584ce1b6c242adb189a7908fcd6e8db0"
+    },
+    "timeline-minecraft-full-release": {
+      "day": "2027-02-14",
+      "fingerprint": "4e7dbfdf519704b8d0764e27da15afb0157a9ca189c0191d48a7a30d75489b39"
+    },
+    "timeline-first-woman-in-space": {
+      "day": "2027-02-15",
+      "fingerprint": "6449d898e96fc6dccd7ff5f805353e90853501c7bbeee280f6e04c2ea3da189d"
+    },
+    "timeline-world-war-ii-begins-in-europe": {
+      "day": "2027-02-17",
+      "fingerprint": "168612e1bbb439a352fae90b3eb6dadb10062666454a3d18424d4e36a3562ecb"
     }
   }
 }
