@@ -1534,6 +1534,32 @@
         "name": "Minecraft",
         "url": "https://www.minecraft.net/en-us/about-minecraft"
       }
+    },
+    {
+      "id": "timeline-nintendo-switch-launch",
+      "factKey": "timeline-nintendo-switch-launch",
+      "title": "Nintendo Switch launch",
+      "caption": "When did Nintendo Switch first launch worldwide?",
+      "explain": "Nintendo announced that the Switch system would launch worldwide on March 3, 2017, so the timeline answer is 2017. Original release territory is worldwide per Nintendo’s wording.",
+      "type": "timeline",
+      "answer": 2017,
+      "source": {
+        "name": "Nintendo UK",
+        "url": "https://www.nintendo.com/en-gb/News/2017/January/Nintendo-Switch-launches-on-3rd-March--1173122.html"
+      }
+    },
+    {
+      "id": "timeline-starry-night-painted",
+      "factKey": "timeline-starry-night-painted",
+      "title": "The Starry Night painted",
+      "caption": "When did Vincent van Gogh paint The Starry Night?",
+      "explain": "The Metropolitan Museum of Art’s artwork information identifies The Starry Night as an 1889 work by Vincent van Gogh, held by MoMA. The timeline answer is 1889.",
+      "type": "timeline",
+      "answer": 1889,
+      "source": {
+        "name": "The Metropolitan Museum of Art",
+        "url": "https://customprints.metmuseum.org/detail/509635/van-gogh-the-starry-night"
+      }
     }
   ]
 }
