@@ -1,0 +1,61 @@
+{
+  "generatedOn": "2026-12-21",
+  "model": "gpt-5.5",
+  "reviewRequired": true,
+  "candidates": [
+    {
+      "id": "timeline-nintendo-switch-launch",
+      "evidence": "Nintendo’s launch announcement says the Switch would launch worldwide on March 3, 2017.",
+      "familiarity": "A very recognizable game console from everyday pop culture; many players can roughly place it after the Wii era and before the 2020s.",
+      "source": {
+        "name": "Nintendo UK",
+        "url": "https://www.nintendo.com/en-gb/News/2017/January/Nintendo-Switch-launches-on-3rd-March--1173122.html"
+      }
+    },
+    {
+      "id": "timeline-grand-theft-auto-v-release",
+      "evidence": "Rockstar’s official newswire says GTA V was available worldwide on September 17, 2013.",
+      "familiarity": "One of the best-known video games of the 2010s; even casual players often know it as a major PS3/Xbox 360-era release.",
+      "source": {
+        "name": "Rockstar Games",
+        "url": "https://www.rockstargames.com/newswire/article/o349k552518949/grand-theft-auto-v-now-available.html"
+      }
+    },
+    {
+      "id": "timeline-starry-night-painted",
+      "evidence": "The Met’s artwork page identifies Van Gogh’s The Starry Night with the date 1889.",
+      "familiarity": "A school-art-history staple and one of the world’s most recognizable paintings; players can plausibly estimate it as late 19th century.",
+      "source": {
+        "name": "The Metropolitan Museum of Art",
+        "url": "https://customprints.metmuseum.org/detail/509635/van-gogh-the-starry-night"
+      }
+    },
+    {
+      "id": "duration-the-little-mermaid-1989",
+      "evidence": "Disney’s official page for the animated The Little Mermaid lists a runtime of 1 hour 22 minutes.",
+      "familiarity": "A famous Disney animated musical; lots of players know it as a typical feature-length family movie even if they do not know the exact runtime.",
+      "source": {
+        "name": "Disney Movies",
+        "url": "https://movies.disney.com/the-little-mermaid"
+      }
+    },
+    {
+      "id": "duration-mlb-pitch-timer-bases-empty-2024",
+      "evidence": "MLB’s 2024 rule-change page says the pitch timer stays at 15 seconds with the bases empty.",
+      "familiarity": "Baseball’s pitch clock has been a highly visible recent rule change; even casual fans may have heard of it.",
+      "source": {
+        "name": "MLB.com",
+        "url": "https://www.mlb.com/news/mlb-rule-changes-for-2024"
+      }
+    },
+    {
+      "id": "duration-soccer-halftime-interval-2018-19",
+      "evidence": "The 2018/19 Laws of the Game say the half-time interval must not exceed 15 minutes.",
+      "familiarity": "Soccer is globally familiar, and halftime is a basic part of watching or playing the sport; players can roughly estimate the break length.",
+      "source": {
+        "name": "FIFA",
+        "url": "https://img.fifa.com/image/upload/khhloe2xoigyna8juxw3.pdf"
+      }
+    }
+  ]
+}

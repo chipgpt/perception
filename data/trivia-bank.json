@@ -1534,6 +1534,84 @@
         "name": "Minecraft",
         "url": "https://www.minecraft.net/en-us/about-minecraft"
       }
+    },
+    {
+      "id": "timeline-nintendo-switch-launch",
+      "factKey": "timeline-nintendo-switch-launch",
+      "title": "Nintendo Switch launch",
+      "caption": "When did Nintendo Switch first launch worldwide?",
+      "explain": "Nintendo announced that the Switch system would launch worldwide on March 3, 2017, so the timeline answer is 2017. Original release territory is worldwide per Nintendo’s wording.",
+      "type": "timeline",
+      "answer": 2017,
+      "source": {
+        "name": "Nintendo UK",
+        "url": "https://www.nintendo.com/en-gb/News/2017/January/Nintendo-Switch-launches-on-3rd-March--1173122.html"
+      }
+    },
+    {
+      "id": "timeline-grand-theft-auto-v-release",
+      "factKey": "timeline-grand-theft-auto-v-release",
+      "title": "Grand Theft Auto V release",
+      "caption": "When did Grand Theft Auto V first arrive in stores worldwide?",
+      "explain": "Rockstar’s release-day post says Grand Theft Auto V became available worldwide for PlayStation 3 and Xbox 360 on September 17, 2013. The answer is the original worldwide release year, 2013.",
+      "type": "timeline",
+      "answer": 2013,
+      "source": {
+        "name": "Rockstar Games",
+        "url": "https://www.rockstargames.com/newswire/article/o349k552518949/grand-theft-auto-v-now-available.html"
+      }
+    },
+    {
+      "id": "timeline-starry-night-painted",
+      "factKey": "timeline-starry-night-painted",
+      "title": "The Starry Night painted",
+      "caption": "When did Vincent van Gogh paint The Starry Night?",
+      "explain": "The Metropolitan Museum of Art’s artwork information identifies The Starry Night as an 1889 work by Vincent van Gogh, held by MoMA. The timeline answer is 1889.",
+      "type": "timeline",
+      "answer": 1889,
+      "source": {
+        "name": "The Metropolitan Museum of Art",
+        "url": "https://customprints.metmuseum.org/detail/509635/van-gogh-the-starry-night"
+      }
+    },
+    {
+      "id": "duration-the-little-mermaid-1989",
+      "factKey": "duration-the-little-mermaid-1989",
+      "title": "The Little Mermaid",
+      "caption": "How long is Disney’s 1989 animated The Little Mermaid?",
+      "explain": "Disney’s official movie page lists the 1989 animated film’s runtime as 1 hour 22 minutes. Converted to seconds, 82 minutes equals 4,920 seconds.",
+      "type": "duration",
+      "answer": 4920,
+      "source": {
+        "name": "Disney Movies",
+        "url": "https://movies.disney.com/the-little-mermaid"
+      }
+    },
+    {
+      "id": "duration-mlb-pitch-timer-bases-empty-2024",
+      "factKey": "duration-mlb-pitch-timer-bases-empty-2024",
+      "title": "MLB pitch timer",
+      "caption": "In MLB’s 2024 pitch-timer rules, how long with bases empty?",
+      "explain": "MLB’s rule explainer says that, starting with the 2024 adjustment, the pitch timer remains 15 seconds with the bases empty. This is a changeable sports rule, so the caption names the 2024 rule context.",
+      "type": "duration",
+      "answer": 15,
+      "source": {
+        "name": "MLB.com",
+        "url": "https://www.mlb.com/news/mlb-rule-changes-for-2024"
+      }
+    },
+    {
+      "id": "duration-soccer-halftime-interval-2018-19",
+      "factKey": "duration-soccer-halftime-interval-2018-19",
+      "title": "Soccer half-time interval",
+      "caption": "In FIFA/IFAB Laws 2018/19, what is the max half-time interval?",
+      "explain": "The FIFA-hosted Laws of the Game 2018/19 state that players are entitled to a half-time interval not exceeding 15 minutes. Fifteen minutes equals 900 seconds.",
+      "type": "duration",
+      "answer": 900,
+      "source": {
+        "name": "FIFA",
+        "url": "https://img.fifa.com/image/upload/khhloe2xoigyna8juxw3.pdf"
+      }
     }
   ]
 }
