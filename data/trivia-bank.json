@@ -1560,6 +1560,32 @@
         "name": "The Metropolitan Museum of Art",
         "url": "https://customprints.metmuseum.org/detail/509635/van-gogh-the-starry-night"
       }
+    },
+    {
+      "id": "timeline-rosa-parks-bus-refusal",
+      "factKey": "timeline-rosa-parks-bus-refusal",
+      "title": "Rosa Parks refuses to move",
+      "caption": "Rosa Parks’s Montgomery bus protest that sparked a major boycott.",
+      "explain": "Rosa Parks is a standard U.S. civil-rights figure taught in school, and the bus boycott is a familiar landmark of the movement. The answer is the year of the December 1 incident, not the later Supreme Court ruling or the end of the boycott.",
+      "type": "timeline",
+      "answer": 1955,
+      "source": {
+        "name": "U.S. National Archives",
+        "url": "https://www.archives.gov/education/lessons/rosa-parks"
+      }
+    },
+    {
+      "id": "timeline-lincoln-penny-introduced",
+      "factKey": "timeline-lincoln-penny-introduced",
+      "title": "Lincoln penny introduced",
+      "caption": "Abraham Lincoln first appears on the U.S. one-cent coin.",
+      "explain": "The U.S. Mint identifies 1909 as the year Lincoln became the first president featured on U.S. coins, honoring his 100th birthday. The penny is everyday U.S. currency, so the subject is familiar even if the date is not.",
+      "type": "timeline",
+      "answer": 1909,
+      "source": {
+        "name": "U.S. Mint",
+        "url": "https://www.usmint.gov/content/usmint/us/en/learn/coins-and-medals/circulating-coins/penny.html"
+      }
     }
   ]
 }
