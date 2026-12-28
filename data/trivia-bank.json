@@ -1575,32 +1575,6 @@
       }
     },
     {
-      "id": "timeline-finding-nemo-released",
-      "factKey": "timeline-finding-nemo-released-us",
-      "title": "Finding Nemo released",
-      "caption": "U.S. theatrical release of Disney•Pixar’s clownfish adventure.",
-      "explain": "This uses the U.S. release date listed by Disney for the original film. It is a widely seen Pixar movie, so many players can anchor it among early-2000s animated hits rather than needing exact date recall.",
-      "type": "timeline",
-      "answer": 2003,
-      "source": {
-        "name": "Disney Movies",
-        "url": "https://movies.disney.com/finding-nemo"
-      }
-    },
-    {
-      "id": "timeline-golden-gate-bridge-opens",
-      "factKey": "timeline-golden-gate-bridge-opens",
-      "title": "Golden Gate Bridge opens",
-      "caption": "Official opening to vehicular traffic on the San Francisco landmark.",
-      "explain": "The National Park Service gives a precise opening to vehicular traffic after more than four years of construction. The bridge is a globally recognizable landmark, and the 1930s setting is guessable from its Art Deco era.",
-      "type": "timeline",
-      "answer": 1937,
-      "source": {
-        "name": "U.S. National Park Service",
-        "url": "https://home.nps.gov/places/000/golden-gate-bridge-plaza.htm"
-      }
-    },
-    {
       "id": "timeline-lincoln-penny-introduced",
       "factKey": "timeline-lincoln-penny-introduced",
       "title": "Lincoln penny introduced",
@@ -1611,32 +1585,6 @@
       "source": {
         "name": "U.S. Mint",
         "url": "https://www.usmint.gov/content/usmint/us/en/learn/coins-and-medals/circulating-coins/penny.html"
-      }
-    },
-    {
-      "id": "duration-hey-jude-single",
-      "factKey": "duration-hey-jude-single",
-      "title": "Hey Jude",
-      "caption": "Length of the Beatles single as listed by the band’s official site.",
-      "explain": "The official Beatles page lists the track length as 7:11. Converted to seconds, that is 7 × 60 + 11 = 431 seconds. It is below an hour, so the answer is given as whole seconds.",
-      "type": "duration",
-      "answer": 431,
-      "source": {
-        "name": "The Beatles",
-        "url": "https://www.thebeatles.com/hey-jude"
-      }
-    },
-    {
-      "id": "duration-wizard-of-oz-film",
-      "factKey": "duration-wizard-of-oz-1939-film",
-      "title": "The Wizard of Oz",
-      "caption": "Runtime of the 1939 MGM film in the Library of Congress record.",
-      "explain": "The Library of Congress item record gives a duration of 101 minutes for the 1939 film. Converted to seconds, 101 × 60 = 6,060 seconds. It is below a day, so whole-minute precision is appropriate.",
-      "type": "duration",
-      "answer": 6060,
-      "source": {
-        "name": "Library of Congress",
-        "url": "https://www.loc.gov/item/95510666/"
       }
     }
   ]
