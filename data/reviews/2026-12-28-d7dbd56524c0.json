@@ -1,0 +1,61 @@
+{
+  "generatedOn": "2026-12-28",
+  "model": "gpt-5.5",
+  "reviewRequired": true,
+  "candidates": [
+    {
+      "id": "timeline-rosa-parks-bus-refusal",
+      "evidence": "The National Archives lesson says Parks refused the bus driver’s instruction and was arrested on December 1, 1955.",
+      "familiarity": "School history and everyday civil-rights references make Rosa Parks broadly recognizable, even if players only estimate the decade.",
+      "source": {
+        "name": "U.S. National Archives",
+        "url": "https://www.archives.gov/education/lessons/rosa-parks"
+      }
+    },
+    {
+      "id": "timeline-finding-nemo-released",
+      "evidence": "Disney’s movie page lists Finding Nemo with a release date of May 30, 2003.",
+      "familiarity": "Popular family film, Pixar canon, sequels, merchandise, and streaming keep it familiar to casual players.",
+      "source": {
+        "name": "Disney Movies",
+        "url": "https://movies.disney.com/finding-nemo"
+      }
+    },
+    {
+      "id": "timeline-golden-gate-bridge-opens",
+      "evidence": "The NPS page says construction ran from January 5, 1933 until the official opening to vehicular traffic on May 28, 1937.",
+      "familiarity": "The Golden Gate Bridge is an iconic U.S. landmark often seen in travel, film, postcards, and school geography.",
+      "source": {
+        "name": "U.S. National Park Service",
+        "url": "https://home.nps.gov/places/000/golden-gate-bridge-plaza.htm"
+      }
+    },
+    {
+      "id": "timeline-lincoln-penny-introduced",
+      "evidence": "The Mint’s penny page says Abraham Lincoln became the first president featured on U.S. coins in 1909.",
+      "familiarity": "Most U.S. players have handled Lincoln pennies, and coin designs are a common casual-collecting topic.",
+      "source": {
+        "name": "U.S. Mint",
+        "url": "https://www.usmint.gov/content/usmint/us/en/learn/coins-and-medals/circulating-coins/penny.html"
+      }
+    },
+    {
+      "id": "duration-hey-jude-single",
+      "evidence": "The Beatles’ official page lists Hey Jude with a length of 7:11.",
+      "familiarity": "A famous Beatles song with an unusually long singalong ending; many listeners know it feels longer than a typical pop single.",
+      "source": {
+        "name": "The Beatles",
+        "url": "https://www.thebeatles.com/hey-jude"
+      }
+    },
+    {
+      "id": "duration-wizard-of-oz-film",
+      "evidence": "The Library of Congress record for the 1939 The Wizard of Oz lists the film duration as 101 minutes.",
+      "familiarity": "The film is a classic family movie with songs and imagery many people know from TV, school, and pop culture.",
+      "source": {
+        "name": "Library of Congress",
+        "url": "https://www.loc.gov/item/95510666/"
+      }
+    }
+  ]
+}
