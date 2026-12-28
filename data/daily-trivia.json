@@ -1554,6 +1554,88 @@
         "angle"
       ],
       "trivia": {}
+    },
+    "2027-02-19": {
+      "types": [
+        "timeline",
+        "motion",
+        "perspective",
+        "view3d",
+        "rhythm"
+      ],
+      "trivia": {
+        "timeline": "timeline-disney-world-opens"
+      }
+    },
+    "2027-02-20": {
+      "types": [
+        "balance",
+        "motion",
+        "memory",
+        "view3d",
+        "timeline"
+      ],
+      "trivia": {
+        "timeline": "timeline-playstation-launched-japan"
+      }
+    },
+    "2027-02-21": {
+      "types": [
+        "angle",
+        "timeline",
+        "perspective",
+        "memory",
+        "motion"
+      ],
+      "trivia": {
+        "timeline": "timeline-playstation-2-japan"
+      }
+    },
+    "2027-02-22": {
+      "types": [
+        "rhythm",
+        "proportion",
+        "perspective",
+        "angle",
+        "balance"
+      ],
+      "trivia": {}
+    },
+    "2027-02-23": {
+      "types": [
+        "balance",
+        "rhythm",
+        "view3d",
+        "timeline",
+        "angle"
+      ],
+      "trivia": {
+        "timeline": "timeline-nintendo-switch-launch"
+      }
+    },
+    "2027-02-24": {
+      "types": [
+        "timeline",
+        "balance",
+        "proportion",
+        "motion",
+        "perspective"
+      ],
+      "trivia": {
+        "timeline": "timeline-the-godfather-released"
+      }
+    },
+    "2027-02-25": {
+      "types": [
+        "view3d",
+        "timeline",
+        "motion",
+        "proportion",
+        "perspective"
+      ],
+      "trivia": {
+        "timeline": "timeline-nes-north-america"
+      }
     }
   },
   "used": {
@@ -2000,6 +2082,30 @@
     "timeline-world-war-ii-begins-in-europe": {
       "day": "2027-02-17",
       "fingerprint": "168612e1bbb439a352fae90b3eb6dadb10062666454a3d18424d4e36a3562ecb"
+    },
+    "timeline-disney-world-opens": {
+      "day": "2027-02-19",
+      "fingerprint": "8d1b1dec11bea147c2a69f7e40b9ce6955bf2cfeeb283dd3d91fe8833710484f"
+    },
+    "timeline-playstation-launched-japan": {
+      "day": "2027-02-20",
+      "fingerprint": "3cfa903ff078fedb53f2b05167af19747b80a946e0d38959e7cbce115854e831"
+    },
+    "timeline-playstation-2-japan": {
+      "day": "2027-02-21",
+      "fingerprint": "e1625a858b6322bc93d4e06605ab08081dbfd7193f3e2ef6e1c00ec100b4e53f"
+    },
+    "timeline-nintendo-switch-launch": {
+      "day": "2027-02-23",
+      "fingerprint": "a312044a0418a0915f7ebeed78b5e11b4fb54b831ed6cd4360e83eb19fc4d841"
+    },
+    "timeline-the-godfather-released": {
+      "day": "2027-02-24",
+      "fingerprint": "e3d0c0387a94316221f3e5913b6232e4dbc44a50bf798162953ad59f3c30a0aa"
+    },
+    "timeline-nes-north-america": {
+      "day": "2027-02-25",
+      "fingerprint": "657cee60b528ef98e2d67b948cd65dde53b943cac462afcb7df2023c33a873a5"
     }
   }
 }
